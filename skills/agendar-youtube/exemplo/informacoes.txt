@@ -1,0 +1,8 @@
+TITULO: Titulo do meu video de exemplo (maximo 100 caracteres)
+Primeira linha da descricao do video.
+
+Segunda parte da descricao, com links e hashtags se quiser.
+#exemplo #video
+
+TAGS:
+tag um, tag dois, tag tres

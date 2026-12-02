@@ -1,0 +1,7 @@
+*.png
+*.jpg
+*.mp4
+*.log
+.env*
+node_modules/
+__pycache__/
